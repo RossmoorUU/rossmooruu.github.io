@@ -534,6 +534,13 @@ section > .container > .row {
   max-width: none;
 }
 
+.pcard-desc {
+  color: var(--ink-soft);
+  font-size: 0.93rem;
+  margin: 0.5rem 0 0;
+  max-width: none;
+}
+
 .uu-band {
   background: var(--paper-2);
   border: 1px solid var(--line);
