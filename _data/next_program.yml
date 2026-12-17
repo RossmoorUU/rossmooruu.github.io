@@ -1,16 +1,26 @@
 ---
-- title: Holiday Music and Memories
-  subtitle: Our Annual Holiday Celebration
-  date: Friday, December 11, 2026
-  month_abbr: Dec
-  day: "11"
+- title: The On-going Journey of Progress
+  subtitle: A discussion with Rev. Leslie Takahashi
+  date: Friday, January 8, 2027
+  month_abbr: Jan
+  day: "8"
   description: >-
-    In December the club sets the speaker aside and gives the hour to the season: seasonal songs and
-    stories from the people in the room. 
-    <br><br>
-    We will have music, a menorah, and flameless Kwanzaa candles, and time to hear how Hanukkah,
-    Christmas, Kwanzaa, and the solstice are kept in this community. You are welcome to listen whether
-    or not you celebrate any of it. Come for the songs even if you have no story to tell.
-  image: holiday_music_and_memories.webp
-  image_alt: Illustration of a golden musical staff winding across a night sky with a menorah, a Christmas tree, a Kwanzaa kinara, and family silhouettes singing and reading together
-  month: 2026-12
+    Rev. Leslie Takahashi, lead minister of Mt. Diablo Unitarian Universalist Church in Walnut Creek, leads a
+    discussion of how we carry our values into the democratic process as the new year, and a new Congress,
+    begin. Bring your questions and your hopes for the year ahead.
+  image: leslie_takahashi.jpeg
+  image_alt: photo of Rev. Leslie Takahashi
+  speaker: Rev. Leslie Takahashi
+  speaker_bio: >-
+    Rev. Leslie Takahashi serves as the Lead Minister at the Mt. Diablo Unitarian Universalist Church where
+    she has been part of the ministry for 16 years.  Prior to entering into the ministry she worked as a journalist
+    and in public policy and leadership development. Her previous positions included serving as Assistant Vice
+    President for the 59-institution North Carolina Community College System and as the Executive Director of the
+    Wildacres Leadership Initiative, a statewide leadership program focused on building a network of leaders across
+    a diversity of backgrounds. Leslie is a contributing author of two books related to the impact of race and her
+    faith and has an upcoming book called Truth, Trauma, and Transformation.  She has held numerous national
+    leadership position in her association and currently served as the president of the Unitarian Universalist
+    Minister’s Association. She lives in Martinez with her two bully breed pups and is the mother to two
+    remarkable adult children.
+  month: 2027-01
+
