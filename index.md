@@ -140,6 +140,7 @@ layout: default
                     {% if program.speaker %}
                     <p class="pcard-who">{{ program.speaker }}{% if program.speaker2 %} and {{ program.speaker2 }}{% endif %}</p>
                     {% endif %}
+                    {% if program.description %}<p class="pcard-desc">{{ program.description }}</p>{% endif %}
                 </article>
             </div>
             {% endif %}
@@ -155,6 +156,7 @@ layout: default
                     <h3>{{ program.speaker }}</h3>
                     {% endif %}
                     {% if program.title and program.speaker %}<p class="pcard-who">{{ program.speaker }}</p>{% endif %}
+                    {% if program.description %}<p class="pcard-desc">{{ program.description }}</p>{% endif %}
                 </article>
             </div>
             {% endif %}
