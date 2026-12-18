@@ -3,3 +3,18 @@
 # The homepage lists these after the current program. Keep entries minimal:
 # a date, and whatever the club has actually settled on (title and/or speaker).
 # A field that is not set renders nothing rather than an empty heading.
+- title: A Life with the Violin
+  subtitle: An hour with violinist Kathryn Hoffer
+  date: Friday, February 12, 2027
+  speaker: Kathryn Hoffer
+  description: >-
+    Kathryn Hoffer plays a couple of unaccompanied pieces on the violin and talks about her life as a
+    musician: the concertmaster's chair, her own instrument, music education in the schools, and the
+    Diablo Symphony, where she plays now. Questions welcome.
+  image: kathryn_hoffer.webp
+  image_alt: photo of Kathryn Hoffer
+  speaker_bio: >-
+    Kathryn Hoffer lived in Anchorage, Alaska for 48 years, where she was concertmaster of the Anchorage
+    Symphony Orchestra, taught privately and in the public school orchestra program, and was an active
+    church musician. She also led an orchestra for amateur adult players much like the Rossmoor String
+    Ensemble, and taught orchestra at a women's prison. She has lived in Rossmoor since April 2022.
