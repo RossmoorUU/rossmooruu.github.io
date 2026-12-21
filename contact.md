@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Contact Us
-description: "How to reach the Unitarian Universalists of Rossmoor — email, meeting details, and the mailing list."
+description: "How to reach the Unitarian Universalists of Rossmoor — email, mailing address, meeting details, and the mailing list."
 ---
 
 <section class="page-head">
@@ -21,6 +21,16 @@ description: "How to reach the Unitarian Universalists of Rossmoor — email, me
                     <p><a href="mailto:info@rossmooruu.org">info@rossmooruu.org</a></p>
                     <p class="mb-0"><a class="btn btn-teal"
                         href="mailto:info@rossmooruu.org?subject=Website feedback">Send an email</a></p>
+                </div>
+
+                <div class="visit-card mt-4">
+                    <h2>Mail</h2>
+                    <p>Unitarian Universalists of Rossmoor<br>
+                        1001 Golden Rain Road<br>
+                        Walnut Creek, CA 94595</p>
+                    <p class="mb-0">Put the club name on the envelope &mdash; club mail is sorted by name,
+                        not by box number. To drop something off in person, use the club mailbox in the
+                        Gateway Administration Building.</p>
                 </div>
             </div>
             <div class="col-lg-6">
