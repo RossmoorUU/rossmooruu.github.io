@@ -15,7 +15,7 @@ The Unitarian Universalists of Rossmoor (UUR) respects your privacy. This Privac
 ## 2. Data Controller & Contact Information
 
 * **Data Controller:** Unitarian Universalists of Rossmoor (UUR)
-* **Registered Address:** 3100 Ptarmigan Dr #2, Walnut Creek CA 94595
+* **Mailing Address:** Unitarian Universalists of Rossmoor, 1001 Golden Rain Road, Walnut Creek, CA 94595
 * **Data Protection Officer (DPO):** Currently, we do not have a designated DPO, but we are committed to data protection best practices.
 * **Email Address for Privacy Inquiries:** [privacy@rossmooruu.org](mailto:privacy@rossmooruu.org)
 * **Website URL:** rossmooruu.org
@@ -87,7 +87,7 @@ We may update this Privacy Policy from time to time. We will notify you of any s
 ## 10. Contact Information
 
 Unitarian Universalists of Rossmoor<br>
-3100 Ptarmigan Dr #2<br>
-Walnut Creek CA 94595
+1001 Golden Rain Road<br>
+Walnut Creek, CA 94595
 
 Email: [privacy@rossmooruu.org](mailto:privacy@rossmooruu.org)
