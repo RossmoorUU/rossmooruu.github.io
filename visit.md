@@ -75,8 +75,8 @@ description: "Directions, gate instructions and what to expect at a Rossmoor UU 
                 <p>Bring your own lunch or just come for the program. People eat and talk before and after.</p>
             </div>
             <div class="col-md-4">
-                <h3>No charge, no pressure</h3>
-                <p>Free and open to Rossmoor residents and their guests. No reservation needed for the program itself.</p>
+                <h3>Free, no pressure</h3>
+                <p>Free to Rossmoor residents and their guests, with a $5 donation requested. No one is turned away. No reservation needed for the program itself.</p>
             </div>
         </div>
         <p class="mt-4"><a href="/past_programs">See what past programs looked like &rarr;</a></p>

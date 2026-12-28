@@ -54,7 +54,7 @@ layout: default
                         <div class="chips">
                             <span class="chip">Vista Room, Hillside Complex</span>
                             <span class="chip">Doors open 11:15</span>
-                            <span class="chip">All welcome, no charge</span>
+                            <span class="chip">All welcome, no one turned away</span>
                         </div>
                     </div>
                 </article>
@@ -126,7 +126,7 @@ layout: default
         <div class="sec-head">
             <div>
                 <h2>Coming up</h2>
-                <p>One program a month. Free and open to all &mdash; no reservation needed.</p>
+                <p>One program a month. Free and open to all, with a $5 donation requested. No one is turned away, and no reservation is needed.</p>
             </div>
             <a class="btn btn-outline-teal" href="/past_programs">Past programs</a>
         </div>
